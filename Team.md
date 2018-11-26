@@ -34,4 +34,5 @@ Here are the members of the Telenav mapping team. There is more information on t
 | **George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) |
 | **Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
 | **Simona Pop | [simonap_telenav](http://www.openstreetmap.org/user/simonap_telenav) | 
+
 **former editors
