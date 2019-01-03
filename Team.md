@@ -5,7 +5,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Gabriela Sinka | [gabis_telenav](http://www.openstreetmap.org/user/gabis_telenav) | 
 | Marina Deac | [marinad_telenav](http://www.openstreetmap.org/user/marinad_telenav) |
 | Mihai Iepure | [mihaii_telenav](http://www.openstreetmap.org/user/mihaii_telenav) |
-| Armin Gheorghina | [arming_telenav](http://www.openstreetmap.org/user/arming_telenav) | 
 | Lacramioara Maghiar | [lacram_telenav](http://www.openstreetmap.org/user/lacram_telenav) | 
 | Istvan Vincze | [istvanv_telenav](http://www.openstreetmap.org/user/istvanv_telenav) | 
 | Lorand Rat | [lorandr_telenav](http://www.openstreetmap.org/user/lorandr_telenav) | 
@@ -13,9 +12,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Alina Negreanu | [alinan_telenav](http://www.openstreetmap.org/user/alinan_telenav) | 
 | Bogdan Petrea | [bogdanp_telenav](http://www.openstreetmap.org/user/bogdanp_telenav) | 
 | Horea Meleg | [hoream_telenav](http://www.openstreetmap.org/user/hoream_telenav) | 
-| Oana Corobeanu | [oanac2_telenav](http://www.openstreetmap.org/user/oanac2_telenav) | 
-| Andrei Sima | [andreis_telenav](http://www.openstreetmap.org/user/andreis_telenav) | 
-| Ionut Rus | [ionutr_telenav](http://www.openstreetmap.org/user/ionutr_telenav) | 
 | Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) |  
 | Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
 | Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
@@ -34,5 +30,9 @@ Here are the members of the Telenav mapping team. There is more information on t
 | **George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) |
 | **Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
 | **Simona Pop | [simonap_telenav](http://www.openstreetmap.org/user/simonap_telenav) | 
+| **Armin Gheorghina | [arming_telenav](http://www.openstreetmap.org/user/arming_telenav) | 
+| **Oana Corobeanu | [oanac2_telenav](http://www.openstreetmap.org/user/oanac2_telenav) | 
+| **Andrei Sima | [andreis_telenav](http://www.openstreetmap.org/user/andreis_telenav) | 
+| **Ionut Rus | [ionutr_telenav](http://www.openstreetmap.org/user/ionutr_telenav) | 
 
 **former editors
