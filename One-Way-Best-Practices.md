@@ -18,7 +18,7 @@ oneway = yes/no<br/>
 <a href="url"><img src="https://help.mapillary.com/hc/article_attachments/115002226869/mapillary-logo-1000px-black.png" align="left" height="42" width="128" ></a><br/> <br/>
 ## **Specification**
 * **Be careful to the digitization direction when you add one way tag, because the digitization direction has to be the same with the one way direction. If not, you can change the direction by selecting the way and press 'R'.**<br/>
-* **Also we add one ways on dual carriage roads. See here(github link) more information.**<br/>
+* **Also we add one ways on dual carriage roads.**<br/>
 ## **How to add a complete oneway information**
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=dEY4QAvRZs8
 " target="_blank"><img src="http://img.youtube.com/vi/dEY4QAvRZs8/0.jpg" 
