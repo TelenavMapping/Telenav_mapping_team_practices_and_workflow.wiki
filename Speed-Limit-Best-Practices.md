@@ -23,3 +23,5 @@
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=EPhV2c18MRI
 " target="_blank"><img src="http://img.youtube.com/vi/EPhV2c18MRI/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Key:maxspeed)
