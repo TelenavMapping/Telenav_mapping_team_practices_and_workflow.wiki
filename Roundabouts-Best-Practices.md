@@ -33,3 +33,5 @@ alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 * Update the geometry of the roads crossing the roundabout and intersect them with the roundabout in separate nodes, thus routing apps can safely recognize that a section of the roundabout has to be driven through.
 
 * If it is the case, also check if there are relations passing thru the roundabout and update them accordingly. This way, you make sure that there are no relation gaps.
+
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout)
