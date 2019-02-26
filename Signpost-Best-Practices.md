@@ -38,4 +38,4 @@ ex: destination:symbol=hospital/airport<br/><br/>
 " target="_blank"><img src="http://img.youtube.com/vi/RGC9_FfhVq8/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Key:destination)
