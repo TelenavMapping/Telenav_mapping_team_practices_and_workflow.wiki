@@ -23,3 +23,6 @@
 ## **Sources**
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Openstreetcam-logo.svg/250px-Openstreetcam-logo.svg.png" align="left" height="42" width="60" ></a>
 <a href="url"><img src="https://help.mapillary.com/hc/article_attachments/115002226869/mapillary-logo-1000px-black.png" align="left" height="42" width="128" ></a><br/> <br/>
+
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dtraffic_signals)
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dstop)
