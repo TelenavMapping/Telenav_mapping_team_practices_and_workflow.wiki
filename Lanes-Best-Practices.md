@@ -69,3 +69,5 @@ alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 * Select _Bidirectional road_, enter the number of lanes and mark the direction for each lane and each travel direction
 * _**Be careful! Lane numbering starts with 1, from the middle of the road, to its edge**_
 * Finally, to double check that your updates are correct, activate the _**Lane and road attributes**_ map paint style and verify if the markings on the road are similar to the symbols in the paint style.
+
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Lanes)
