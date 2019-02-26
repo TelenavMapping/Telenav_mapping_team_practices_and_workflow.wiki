@@ -43,3 +43,5 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=XR5kWsL0GKQ
 " target="_blank"><img src="http://img.youtube.com/vi/XR5kWsL0GKQ/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+## [Related OSM Wiki Page](https://wiki.openstreetmap.org/wiki/Relation:restriction)
