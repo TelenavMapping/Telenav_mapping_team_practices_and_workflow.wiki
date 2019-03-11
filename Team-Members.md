@@ -10,7 +10,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Lorand Rat | [lorandr_telenav](http://www.openstreetmap.org/user/lorandr_telenav) | 
 | Marian Poara | [marianp_telenav](http://www.openstreetmap.org/user/marianp_telenav) | 
 | Alina Negreanu | [alinan_telenav](http://www.openstreetmap.org/user/alinan_telenav) | 
-| Bogdan Petrea | [bogdanp_telenav](http://www.openstreetmap.org/user/bogdanp_telenav) | 
 | Horea Meleg | [hoream_telenav](http://www.openstreetmap.org/user/hoream_telenav) | 
 | Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) |  
 | Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
@@ -34,5 +33,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | **Oana Corobeanu | [oanac2_telenav](http://www.openstreetmap.org/user/oanac2_telenav) | 
 | **Andrei Sima | [andreis_telenav](http://www.openstreetmap.org/user/andreis_telenav) | 
 | **Ionut Rus | [ionutr_telenav](http://www.openstreetmap.org/user/ionutr_telenav) | 
+| **Bogdan Petrea | [bogdanp_telenav](http://www.openstreetmap.org/user/bogdanp_telenav) | 
 
 **former editors
