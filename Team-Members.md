@@ -23,6 +23,8 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Martijn van Exel      | [mvexel](http://www.openstreetmap.org/user/mvexel)      | 
 | Catalina Dascalu | [catalinad_telenav](https://www.openstreetmap.org/user/catalinad_telenav) | 
 | Danut Andron | [danuta_telenav](https://www.openstreetmap.org/user/danuta_telenav) |
+| Paul Nicoara | [pauln_telenav](https://www.openstreetmap.org/user/pauln_telenav) |
+| Szilard Kacso | [szilardk_telenav](https://www.openstreetmap.org/user/szilardk_telenav) |
 | **Manuela Butuc | [manuelab_telenav](https://www.openstreetmap.org/user/manuelab_telenav)| 
 | **Iulia Heresanu | [iuliah_telenav](https://www.openstreetmap.org/user/iuliah_telenav)| 
 | **Florin Badita | [florinbadita_telenav](http://www.openstreetmap.org/user/florinbadita_telenav) | 
